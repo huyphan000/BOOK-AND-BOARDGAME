@@ -3,7 +3,7 @@
 
 #include "Date.h"
 
-// INTERFACE THUẦN: IRenewable - Dành cho KH có thẻ / gói ưu đãi cần gia hạn (HSSV, VIP)
+// INTERFACE: IRenewable - Dành cho KH có thẻ / gói ưu đãi cần gia hạn (HSSV, VIP)
 class IRenewable {
 public:
     virtual ~IRenewable() {}
