@@ -18,7 +18,7 @@ public:
     static bool isValid(int d, int m, int y); // Kiểm tra ngày hợp lệ
     Date(int d = 1, int m = 1, int y = 2026); // Khởi tạo ngày hợp lệ
 
-    int getMonth() const;
+    int getMonth() const; // Lấy tháng (chỉ đọc, dùng để xét ưu đãi tháng sinh nhật)
 
     bool isOnOrAfter(const Date& o) const; // Kiểm tra ngày này >= ngày o
     string toString() const;               // Chuyển thành chuỗi "dd/mm/yyyy"
